@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brother Brother Organics | Pasture Raised Eggs | Tiaro, Fraser Coast QLD</title>
+<meta name="description" content="Brother Brother Organics is a 100% locally family owned business producing premium quality pasture raised eggs in the Fraser Coast Region, Tiaro QLD.">
+<link rel="icon" type="image/png" href="images/favicon-64.png">
+<link rel="apple-touch-icon" href="images/logo-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300..900;1,300..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  document.documentElement.classList.add('js');
+  if ('IntersectionObserver' in window) document.documentElement.classList.add('has-io');
+</script>
+<style>
+  :root {
+    --cream: #f7f1e4;
+    --cream-deep: #efe4cd;
+    --ink: #211d15;
+    --ink-soft: #4a4335;
+    --green-deep: #1e2b1c;
+    --green: #4c6b3f;
+    --rust: #b5622c;
+    --gold: #c99a4b;
+    --line: rgba(33,29,21,0.14);
+    --line-light: rgba(255,255,255,0.2);
+    --white: #ffffff;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ink-soft);
+    background: var(--cream);
+    line-height: 1.65;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; display: block; }
+
+  a { color: inherit; }
+
+  h1, h2, h3 {
+    font-family: 'Fraunces', serif;
+    color: var(--ink);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+  }
+
+  em, i { font-style: italic; font-weight: 400; color: var(--rust); }
+
+  .container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--rust);
+    margin-bottom: 18px;
+  }
+
+  .eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 1px;
+    background: var(--rust);
+    display: inline-block;
+  }
+
+  .section-title {
+    font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+    font-weight: 500;
+    margin-bottom: 22px;
+    max-width: 620px;
+  }
+
+  section { padding: 120px 0; }
+
+  /* Reveal-on-scroll (progressive enhancement: hidden only once JS + IntersectionObserver are confirmed available) */
+  .js.has-io .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.9s cubic-bezier(.22,.61,.36,1), transform 0.9s cubic-bezier(.22,.61,.36,1);
+  }
+  .js.has-io .reveal.in-view { opacity: 1; transform: translateY(0); }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  }
+
+  /* Header */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(247,241,228,0.88);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 32px;
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.15rem;
+    color: var(--ink);
+    letter-spacing: 0.01em;
+  }
+
+  .brand-mark {
+    width: 40px;
+    height: 40px;
+    display: block;
+    object-fit: contain;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 36px;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    font-weight: 500;
+    color: var(--ink-soft);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: color 0.2s ease;
+  }
+
+  nav ul li a:hover { color: var(--rust); }
+
+  .nav-cta {
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+    padding: 10px 22px !important;
+    color: var(--ink) !important;
+  }
+
+  .nav-cta:hover {
+    background: var(--ink);
+    color: var(--cream) !important;
+  }
+
+  /* Hero */
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(15,17,10,0.45) 0%, rgba(12,14,9,0.35) 45%, rgba(10,12,8,0.8) 100%),
+      url("images/hero-family.jpg");
+    background-size: cover;
+    background-position: center 28%;
+    color: var(--white);
+    min-height: 92vh;
+    padding: 40px 32px 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+  }
+
+  .hero-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .hero-eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.72rem;
+    font-weight: 600;
+    opacity: 0.9;
+    margin-bottom: 26px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero-eyebrow::before {
+    content: "";
+    width: 30px;
+    height: 1px;
+    background: rgba(255,255,255,0.7);
+  }
+
+  .hero h1 {
+    font-size: clamp(2.6rem, 6vw, 4.6rem);
+    color: var(--white);
+    font-weight: 400;
+    max-width: 850px;
+    margin-bottom: 26px;
+  }
+
+  .hero p {
+    font-size: 1.15rem;
+    max-width: 480px;
+    margin-bottom: 40px;
+    opacity: 0.92;
+    font-weight: 400;
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 15px 32px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+  }
+
+  .btn:hover { transform: translateY(-2px); }
+
+  .btn-primary {
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  .btn-primary:hover { background: var(--white); }
+
+  .link-arrow {
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--white);
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+    padding-bottom: 4px;
+    transition: border-color 0.2s ease, opacity 0.2s ease;
+  }
+
+  .link-arrow:hover { border-color: var(--white); }
+
+  .scroll-cue {
+    position: absolute;
+    bottom: 34px;
+    left: 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.75);
+  }
+
+  .scroll-cue .line {
+    width: 1px;
+    height: 40px;
+    background: rgba(255,255,255,0.4);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .scroll-cue .line::after {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.95);
+    animation: scrollcue 2.2s ease-in-out infinite;
+  }
+
+  @keyframes scrollcue {
+    0% { top: -100%; }
+    60% { top: 100%; }
+    100% { top: 100%; }
+  }
+
+  /* Intro / About */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .about-text p {
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+    max-width: 480px;
+  }
+
+  .about-visual {
+    border-radius: 4px;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+  }
+
+  .about-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 90px;
+    border-top: 1px solid var(--line);
+    padding-top: 40px;
+  }
+
+  .stat {
+    border-left: 1px solid var(--line);
+    padding-left: 24px;
+  }
+
+  .stat:first-child { border-left: none; padding-left: 0; }
+
+  .stat strong {
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-size: 2.4rem;
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  .stat span {
+    font-size: 0.72rem;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  /* Why us - numbered list */
+  .why-us { background: var(--cream-deep); }
+
+  .numbered-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-top: 60px;
+    border-top: 1px solid var(--line);
+  }
+
+  .numbered-item {
+    padding: 40px 36px 40px 0;
+    border-right: 1px solid var(--line);
+  }
+
+  .numbered-item:last-child { border-right: none; }
+
+  .numbered-item .num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--rust);
+    font-size: 1rem;
+    margin-bottom: 22px;
+    display: block;
+  }
+
+  .numbered-item h3 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+
+  .numbered-item p {
+    font-size: 0.98rem;
+    color: var(--ink-soft);
+  }
+
+  /* Our Eggs */
+  .eggs-section { background: var(--cream); }
+
+  .eggs-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+    margin-top: 60px;
+  }
+
+  .eggs-photo {
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .eggs-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .eggs-photo.tall { grid-row: span 2; }
+
+  .eggs-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .eggs-text {
+    margin-top: 40px;
+    max-width: 640px;
+    font-size: 1.05rem;
+  }
+
+  /* Markets */
+  .markets-section { background: var(--cream-deep); }
+
+  .markets-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 80px;
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  .markets-photos {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 16px;
+  }
+
+  .markets-photos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  .markets-photos .stall-shot { aspect-ratio: 3/4; }
+  .markets-photos .family-shot { aspect-ratio: 3/4; margin-top: 40px; }
+
+  .markets-text p {
+    font-size: 1.05rem;
+    margin-bottom: 24px;
+    max-width: 440px;
+  }
+
+  .markets-note {
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    max-width: 440px;
+  }
+
+  .markets-note strong { color: var(--ink); font-weight: 600; }
+  .markets-note a { color: var(--rust); text-decoration: underline; }
+
+  /* Facebook feed */
+  .feed-section { background: var(--cream); }
+
+  .feed-section .eyebrow, .feed-section .section-title { margin-left: auto; margin-right: auto; text-align: left; }
+
+  .fb-embed-wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 50px;
+    align-items: start;
+  }
+
+  .fb-frame-card {
+    background: var(--white);
+    border-radius: 4px;
+    padding: 0;
+    border: 1px solid var(--line);
+    width: 100%;
+  }
+
+  .fb-feed-clip {
+    position: relative;
+    height: 560px;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+
+  .fb-feed-clip::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 70px;
+    background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 90%);
+    pointer-events: none;
+  }
+
+  .fb-frame-card iframe {
+    width: 100%;
+    border: none;
+    display: block;
+  }
+
+  .fb-see-more {
+    display: inline-block;
+    margin-top: 40px;
+    font-weight: 600;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 4px;
+  }
+
+  .fb-see-more:hover { color: var(--rust); border-color: var(--rust); }
+
+  @media (max-width: 900px) {
+    .fb-embed-wrap { grid-template-columns: 1fr; max-width: 420px; }
+  }
+
+  /* Contact */
+  .contact {
+    background: var(--green-deep);
+    color: rgba(255,255,255,0.85);
+  }
+
+  .contact .eyebrow { color: var(--gold); }
+  .contact .eyebrow::before { background: var(--gold); }
+  .contact .section-title { color: var(--white); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 60px;
+    border-top: 1px solid var(--line-light);
+    padding-top: 40px;
+  }
+
+  .contact-card {
+    border-left: 1px solid var(--line-light);
+    padding-left: 24px;
+  }
+
+  .contact-card:first-child { border-left: none; padding-left: 0; }
+
+  .contact-card h3 {
+    font-size: 0.72rem;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--gold);
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .contact-card a, .contact-card p {
+    text-decoration: none;
+    font-size: 1.1rem;
+    color: var(--white);
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+  }
+
+  .map-wrap {
+    margin-top: 60px;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid var(--line-light);
+    filter: grayscale(0.3) contrast(1.05);
+  }
+
+  .map-wrap iframe {
+    width: 100%;
+    height: 340px;
+    border: 0;
+    display: block;
+  }
+
+  /* Footer */
+  footer {
+    background: var(--ink);
+    color: rgba(255,255,255,0.6);
+    padding: 40px 32px;
+    font-size: 0.8rem;
+  }
+
+  footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  footer a { color: rgba(255,255,255,0.85); text-decoration: none; font-weight: 500; }
+  footer a:hover { color: var(--gold); }
+
+  @media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; gap: 50px; }
+    .about-visual { order: -1; aspect-ratio: 16/9; }
+    .numbered-grid { grid-template-columns: 1fr 1fr; }
+    .numbered-item:nth-child(2n) { border-right: none; }
+    .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+    .contact-card { border-left: none; padding-left: 0; border-top: 1px solid var(--line-light); padding-top: 20px; }
+    .contact-card:first-child { border-top: none; padding-top: 0; }
+    .markets-grid { grid-template-columns: 1fr; gap: 40px; }
+    .markets-photos { order: -1; }
+    .stat-row { grid-template-columns: 1fr 1fr; row-gap: 30px; }
+    .stat:nth-child(2n) { border-left: 1px solid var(--line); padding-left: 24px; }
+    .stat:nth-child(odd) { border-left: none; padding-left: 0; }
+  }
+
+  @media (max-width: 640px) {
+    section { padding: 80px 0; }
+    nav ul li:not(:last-child) { display: none; }
+    .brand { font-size: 1rem; }
+    .hero { min-height: 100vh; padding: 30px 20px 70px; }
+    .hero p { max-width: 100%; }
+    .eggs-grid { grid-template-columns: 1fr; }
+    .eggs-photo.tall { grid-row: auto; }
+    .eggs-side { flex-direction: row; }
+    .numbered-grid { grid-template-columns: 1fr; }
+    .numbered-item { border-right: none !important; border-bottom: 1px solid var(--line); }
+    .markets-photos { grid-template-columns: 1fr 1fr; }
+    .markets-photos .family-shot { margin-top: 0; }
+    .scroll-cue { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand">
+      <img class="brand-mark" src="images/logo-180.png" alt="Brother Brother Organics logo">
+      Brother Brother Organics
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#eggs">Our Eggs</a></li>
+        <li><a href="#markets">Markets</a></li>
+        <li><a href="#feed">Facebook</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">100% Family Owned &middot; Est. 2018 &middot; Tiaro, Fraser Coast QLD</div>
+    <h1>Premium pasture raised eggs, <em>straight from our family farm.</em></h1>
+    <p>We are a 100% locally family owned business producing premium quality pasture raised eggs in the Fraser Coast Region.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#contact">Get In Touch</a>
+      <a class="link-arrow" href="https://www.facebook.com/brotherbrotherorganics" target="_blank" rel="noopener">Visit Our Facebook &rarr;</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span class="line"></span> Scroll</div>
+</section>
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-text reveal">
+      <div class="eyebrow">Our Story</div>
+      <h2 class="section-title">A family farm <em>you can trust.</em></h2>
+      <p>Brother Brother Organics is proudly 100% locally family owned and operated, right here in the Fraser Coast Region. Our hens roam free on open pasture, producing eggs of a quality you can taste — richer yolks, better texture, and nothing but honest farming behind every dozen.</p>
+      <p>We believe good food starts with how animals are raised. That's why our hens have room to roam, forage, and live the way nature intended — and why our community keeps coming back.</p>
+    </div>
+    <div class="about-visual reveal"><img src="images/pasture-hen.jpg" alt="One of our pasture raised hens roaming free at Brother Brother Organics"></div>
+    <div class="stat-row reveal" style="grid-column: 1 / -1;">
+      <div class="stat">
+        <strong>2018</strong>
+        <span>Est. &amp; Family Run</span>
+      </div>
+      <div class="stat">
+        <strong>5.3K+</strong>
+        <span>Facebook Followers</span>
+      </div>
+      <div class="stat">
+        <strong>100%</strong>
+        <span>Recommended (19 Reviews)</span>
+      </div>
+      <div class="stat">
+        <strong>100%</strong>
+        <span>Pasture Raised</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="why-us">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Why Choose Us</div>
+      <h2 class="section-title">Quality you can see <em>in every yolk.</em></h2>
+    </div>
+    <div class="numbered-grid reveal">
+      <div class="numbered-item">
+        <span class="num">— 01</span>
+        <h3>Pasture Raised</h3>
+        <p>Our hens roam freely on open pasture, living naturally and foraging as they should.</p>
+      </div>
+      <div class="numbered-item">
+        <span class="num">— 02</span>
+        <h3>100% Family Owned</h3>
+        <p>A genuine local family business — no corporate ownership, just honest farming.</p>
+      </div>
+      <div class="numbered-item">
+        <span class="num">— 03</span>
+        <h3>Local to Fraser Coast</h3>
+        <p>Proudly based in Tiaro, QLD, supplying premium eggs across the Fraser Coast Region.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="eggs" class="eggs-section">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Straight From The Nest</div>
+      <h2 class="section-title">Our eggs, <em>packed with care.</em></h2>
+    </div>
+    <div class="eggs-grid reveal">
+      <div class="eggs-photo tall">
+        <img src="images/egg-carton.jpg" alt="A carton of Brother Brother Organics free range pasture raised eggs">
+      </div>
+      <div class="eggs-side">
+        <div class="eggs-photo">
+          <img src="images/triple-yolk.jpg" alt="Fresh eggs cracked open showing rich, deep orange yolks">
+        </div>
+        <div class="eggs-photo">
+          <img src="images/delivery-van.jpg" alt="Brother Brother Organics on the road delivering fresh eggs">
+        </div>
+      </div>
+    </div>
+    <p class="eggs-text reveal">Every carton is packed by hand on our Tiaro farm and labelled as a locally family owned and run business. From nest to carton, our eggs are outdoor-raised, all day, every day — so when you crack one open, you'll see the difference: rich, deep orange yolks and a taste you won't get from supermarket eggs.</p>
+  </div>
+</section>
+
+<section id="markets" class="markets-section">
+  <div class="container markets-grid">
+    <div class="markets-photos reveal">
+      <img class="stall-shot" src="images/market-stall.jpg" alt="The Brother Brother Organics stall set up at a local farmers market">
+      <img class="family-shot" src="images/market-family.jpg" alt="The Brother Brother Organics family at a market stall">
+    </div>
+    <div class="markets-text reveal">
+      <div class="eyebrow">Come Say Hello</div>
+      <h2 class="section-title">Find us <em>at the markets.</em></h2>
+      <p>You'll find our red marquee popping up at local markets around the Fraser Coast — come and grab a carton fresh from the stall and say hello to the family behind Brother Brother Organics.</p>
+      <div class="markets-note"><strong>Which markets, which weeks?</strong> Follow our <a href="https://www.facebook.com/brotherbrotherorganics" target="_blank" rel="noopener">Facebook page</a> for our up-to-date market schedule and locations — we post our stall locations and days there every week.</div>
+    </div>
+  </div>
+</section>
+
+<section id="feed" class="feed-section">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Stay Updated</div>
+      <h2 class="section-title">Latest from our <em>Facebook page.</em></h2>
+      <p style="max-width:480px;">Our 3 most recent posts, straight from Facebook.</p>
+    </div>
+    <div class="fb-embed-wrap reveal">
+      <div class="fb-frame-card">
+        <div class="fb-feed-clip">
+          <iframe
+            src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fbrotherbrotherorganics%2Fposts%2Fpfbid0LMxL9sMt4kLRrFLboo12MrE41ZEJVjaPuMEQK59RneLDzK6FYcJDdtVbz9LxHXWAl&show_text=true&width=350"
+            width="100%"
+            height="560"
+            style="border:none;"
+            scrolling="no"
+            frameborder="0"
+            allowfullscreen="true"
+            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+          </iframe>
+        </div>
+      </div>
+      <div class="fb-frame-card">
+        <div class="fb-feed-clip">
+          <iframe
+            src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fbrotherbrotherorganics%2Fposts%2Fpfbid02jsLFckaAQEU7ExspHPWP43Hn4gT4LSniy1QrNtH4wUh2SJRBfvCvpoiuf5dLwvifl&show_text=true&width=350"
+            width="100%"
+            height="560"
+            style="border:none;"
+            scrolling="no"
+            frameborder="0"
+            allowfullscreen="true"
+            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+          </iframe>
+        </div>
+      </div>
+      <div class="fb-frame-card">
+        <div class="fb-feed-clip">
+          <iframe
+            src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fbrotherbrotherorganics%2Fposts%2Fpfbid0gn7uuPxANn1wHV6nwG2hrj7v99912bahpode7kQcjZW9DmnCLdz9FdJBrq2j7EnKl&show_text=true&width=350"
+            width="100%"
+            height="560"
+            style="border:none;"
+            scrolling="no"
+            frameborder="0"
+            allowfullscreen="true"
+            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+          </iframe>
+        </div>
+      </div>
+    </div>
+    <a class="fb-see-more" href="https://www.facebook.com/brotherbrotherorganics" target="_blank" rel="noopener">See more on Facebook &rarr;</a>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Get In Touch</div>
+      <h2 class="section-title">Visit or contact <em>Brother Brother Organics.</em></h2>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-card">
+        <h3>Address</h3>
+        <p>2554 Mungar Road<br>Tiaro, QLD 4650<br>Australia</p>
+      </div>
+      <div class="contact-card">
+        <h3>Phone</h3>
+        <a href="tel:+61435753429">0435 753 429</a>
+      </div>
+      <div class="contact-card">
+        <h3>Email</h3>
+        <a href="mailto:brotherorganics@bigpond.com">brotherorganics@bigpond.com</a>
+      </div>
+    </div>
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps?q=2554+Mungar+Road,+Tiaro,+QLD+4650,+Australia&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Brother Brother Organics — Fraser Coast Region, QLD.</span>
+    <a href="https://www.facebook.com/brotherbrotherorganics" target="_blank" rel="noopener">Facebook &rarr;</a>
+  </div>
+</footer>
+
+<script>
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(function(el) {
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
